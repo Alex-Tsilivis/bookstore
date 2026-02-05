@@ -1,0 +1,5 @@
+The Great Gatsby,F. Scott Fitzgerald,Scribner,1925,10.99
+To Kill a Mockingbird,Harper Lee,J.B. Lippincott & Co.,1960,8.99
+1984,George Orwell,Secker & Warburg,1949,9.50
+Clean Code,Robert C. Martin,Prentice Hall,2008,32.99
+The Hobbit,J.R.R. Tolkien,George Allen & Unwin,1937,12.49
